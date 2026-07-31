@@ -4,52 +4,22 @@
 
 Senior Software Engineer with 8+ years of experience building scalable enterprise applications using **C#, ASP.NET Core, React, TypeScript, SQL Server, and Azure**.
 
-Experienced in designing and developing **full-stack applications, RESTful APIs, microservices, cloud-native solutions, and enterprise integrations** across healthcare, FinTech, ERP, and business automation domains.
-
-Passionate about clean code, scalable architecture, cloud technologies, and solving complex engineering problems.
-
----
+Experienced in **full-stack development, REST APIs, microservices, cloud-native applications, enterprise integrations, and application modernization**.
 
 ## 🛠️ Tech Stack
 
-**Backend**
-- C#, .NET Framework, .NET Core, ASP.NET Core
-- Web API, EF Core, Dapper, LINQ
-- Microservices, REST APIs, Background Services
+**Backend:** C#, .NET, ASP.NET Core, Web API, EF Core, Dapper  
+**Frontend:** React, TypeScript, JavaScript, Redux, Angular  
+**Cloud & DevOps:** Azure, Docker, Kubernetes, Azure DevOps CI/CD  
+**Data:** SQL Server, Azure SQL, PostgreSQL, MongoDB, Redis  
+**Architecture:** Microservices, Clean Architecture, CQRS, DDD, OAuth 2.0
 
-**Frontend**
-- React, TypeScript, JavaScript
-- Redux, Angular, Blazor
+## 💼 Focus Areas
 
-**Cloud & DevOps**
-- Azure (App Services, Functions, AKS, Service Bus, Storage)
-- Docker, Kubernetes
-- Azure DevOps CI/CD, GitHub Actions
+- Enterprise application development
+- Cloud-native solutions
+- API and microservices architecture
+- System modernization
+- AI-enabled applications
 
-**Data & Messaging**
-- SQL Server, Azure SQL, PostgreSQL
-- MongoDB, Redis, Snowflake
-- Kafka, RabbitMQ
-
-**Architecture & Security**
-- Clean Architecture
-- SOLID Principles
-- CQRS, DDD, Event-Driven Architecture
-- OAuth 2.0, OpenID Connect, JWT, RBAC
-
----
-
-## 💼 Experience Highlights
-
-- Built and modernized enterprise applications using modern .NET and cloud technologies.
-- Developed scalable APIs and microservices supporting business-critical workflows.
-- Migrated applications to cloud-native architectures using Docker, Kubernetes, and Azure.
-- Designed enterprise integrations with ERP systems, external APIs, and distributed services.
-- Implemented secure authentication and authorization solutions for enterprise applications.
-
----
-
-## 📫 Connect
-
-- LinkedIn: [Your LinkedIn URL]
-- Portfolio: [Your Portfolio URL]
+📫 LinkedIn: [Your LinkedIn URL]
