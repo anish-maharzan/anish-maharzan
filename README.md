@@ -8,11 +8,16 @@ Experienced in **full-stack development, REST APIs, microservices, cloud-native 
 
 ## 🛠️ Tech Stack
 
-**Backend:** C#, .NET, ASP.NET Core, Web API, EF Core, Dapper, LINQ  
-**Frontend:** React, Angular, TypeScript, JavaScript, Redux  
-**Cloud & DevOps:** Azure, AWS, Docker, Kubernetes, Azure DevOps CI/CD  
-**Data:** SQL Server, Azure SQL, PostgreSQL, MongoDB, Redis  
-**Architecture:** Microservices, Clean Architecture, CQRS, DDD
+- **Backend:** C#, .NET 10+, .NET Core, .NET Framework, ASP.NET Core MVC, ASP.NET Core Web API, Entity Framework Core  
+- **Frontend:** Angular 16+, NgRx, React, Redux, TypeScript, JavaScript, HTML5, CSS3, Bootstrap  
+- **Databases:** SQL Server, PostgreSQL, Azure SQL, Cosmos DB, Redis  
+- **Cloud Platforms:** Microsoft Azure (App Services, Functions, AKS, Storage, Service Bus, Key Vault)  
+- **DevOps & Containers:** Azure DevOps, Docker, Kubernetes, CI/CD Pipelines, GitHub Actions  
+- **Architecture:** Microservices, Clean Architecture, CQRS, Domain-Driven Design (DDD), Event-Driven Architecture  
+- **APIs & Messaging:** RESTful APIs, gRPC, Kafka  
+- **Security & Authentication:** OAuth 2.0, OpenID Connect (OIDC), JWT, OWASP, Okta SSO  
+- **Testing:** Unit Testing, xUnit, Test-Driven Development (TDD)  
+- **Tools & Methodologies:** Git, GitHub, Jira, Postman, Power BI, Agile, Scrum, SDLC  
 
 ## 💼 Focus Areas
 
